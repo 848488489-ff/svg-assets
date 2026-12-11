@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="20" role="img" aria-label="type: obfuscator">
+  <title>type: obfuscator</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbbbbb" stop-opacity="0.1"/>
+    <stop offset="1" stop-opacity="0.1"/>
+  </linearGradient>
+  <clipPath id="r"><rect width="136" height="20" rx="3" fill="#ffffff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="46" height="20" fill="#555555"/>
+    <rect x="46" width="90" height="20" fill="#c9510c"/>
+    <rect width="136" height="20" fill="url(#s)"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="bold">
+    <text x="23" y="15" fill="#010101" fill-opacity="0.3">type</text>
+    <text x="23" y="14">type</text>
+    <text x="91" y="15" fill="#010101" fill-opacity="0.3">obfuscator</text>
+    <text x="91" y="14">obfuscator</text>
+  </g>
+</svg>
